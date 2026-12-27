@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salesianos Chapalita Basketball — Portafolio Coach Aldo Villavicencio</title>
+<meta name="description" content="Caso de portafolio: sistema digital de comunicación para equipos formativos de básquetbol, avisos, partidos, horarios y uniformes para papás.">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+:root{--primary-color:#004d99;--secondary-color:#ffcc00;--tertiary-color:#e6e6e6;--accent-color:#2196F3;--accent-hover:#1976D2;--background-dark:#f0f2f5;--text-dark:#333;--text-light:#fff;--card-bg:#ffffff;--border-color:#e0e0e0}
+*{box-sizing:border-box}
+body{font-family:'Montserrat',sans-serif;background-color:var(--background-dark);margin:0;padding:0;line-height:1.6;color:var(--text-dark);overflow-x:hidden}
+header{background:linear-gradient(135deg,var(--primary-color),#003366);color:var(--text-light);padding:30px 20px;text-align:center;border-bottom:8px solid var(--secondary-color);box-shadow:0 4px 15px rgba(0,0,0,.1)}
+.header-content{display:flex;justify-content:center;align-items:center;gap:20px;flex-wrap:wrap}
+.logo{width:90px;height:auto;border-radius:50%;border:3px solid var(--secondary-color);box-shadow:0 0 10px rgba(255,255,255,.2);transition:transform .3s ease}
+.logo:hover{transform:scale(1.1)}
+.titles h1{margin:0;font-size:2.5em;font-weight:700}
+.titles h2{margin:5px 0 0;font-size:1.2em;font-weight:400;color:var(--secondary-color)}
+.disclaimer{max-width:1200px;margin:20px auto 0;padding:14px 20px;background:#fff8e1;border-left:5px solid var(--secondary-color);border-radius:8px;font-size:.95em}
+.main-container{max-width:1200px;margin:30px auto;padding:20px;background-color:var(--card-bg);box-shadow:0 10px 30px rgba(0,0,0,.1);border-radius:12px}
+.menu-toggle{display:none;width:100%;padding:15px;background-color:var(--primary-color);color:var(--text-light);border:none;border-radius:8px;font-size:1.1em;font-weight:600;cursor:pointer;margin-bottom:15px}
+.tab-menu{display:flex;flex-wrap:nowrap;justify-content:center;gap:10px;margin-bottom:25px;border-bottom:2px solid var(--border-color);padding-bottom:15px}
+.menu-button{background-color:var(--tertiary-color);border:none;border-radius:50px;padding:15px 30px;font-size:1.1em;font-weight:600;color:var(--primary-color);cursor:pointer;transition:all .3s ease;flex:1 1 auto;white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:10px;box-shadow:0 4px 6px rgba(0,0,0,.1)}
+.menu-button:hover,.menu-button.active{background-color:var(--accent-color);color:var(--text-light)}
+.tab-content,.sub-tab-content{display:none;animation:fadeIn .8s ease-in-out}
+.tab-content.active,.sub-tab-content.active{display:block}
+@keyframes fadeIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.tab-sub-container{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:20px 0;border-bottom:1px solid var(--border-color);padding-bottom:10px}
+.tab-sub-button{background:transparent;border:none;padding:10px 15px;font-size:1em;font-weight:600;color:var(--text-dark);cursor:pointer;border-bottom:2px solid transparent}
+.tab-sub-button:hover,.tab-sub-button.active{color:var(--primary-color);border-bottom:2px solid var(--primary-color)}
+.section-card{background:var(--card-bg);border-left:5px solid var(--secondary-color);padding:25px;margin-bottom:25px;border-radius:8px;box-shadow:0 4px 15px rgba(0,0,0,.05)}
+h3,h4{color:var(--primary-color);font-weight:700;margin-top:0}
+ul{list-style:none;padding-left:0} li{margin-bottom:12px;position:relative;padding-left:25px} li::before{content:"🏀";position:absolute;left:0}
+.table-container{overflow-x:auto}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.95em}
+th,td{padding:12px 15px;text-align:left;border-bottom:1px solid var(--border-color)}
+th{background:var(--primary-color);color:var(--text-light)} tr:nth-child(even){background:#f9f9f9}
+.cta-button{display:inline-block;padding:14px 28px;background:var(--accent-color);color:var(--text-light);text-decoration:none;border-radius:50px;margin-top:15px;font-weight:600}
+.cta-button:hover{background:var(--accent-hover)}
+footer{text-align:center;padding:20px;background:var(--primary-color);color:var(--text-light);margin-top:30px;border-top:5px solid var(--secondary-color);font-size:.9em}
+@media (max-width:992px){.menu-toggle{display:flex;align-items:center;justify-content:center;gap:10px}.tab-menu{flex-direction:column;display:none;border-bottom:none}.tab-menu.open{display:flex}.menu-button{width:100%}.tab-sub-container{flex-direction:column}.tab-sub-button,.cta-button{width:100%}}
+@media (max-width:768px){.header-content{flex-direction:column}.titles h1{font-size:2em}}
+</style>
+</head>
+<body>
+<header>
+    <div class="header-content">
+        <img src="https://i.imgur.com/LxkAOdu.png" alt="Logo Salesiano Anáhuac Chapalita" class="logo">
+        <div class="titles">
+            <h1>Salesianos Chapalita Basketball</h1>
+            <h2>Colegio Salesiano Anáhuac Chapalita</h2>
+        </div>
+    </div>
+</header>
+<p class="disclaimer"><strong>Versión de portafolio:</strong> los nombres reales fueron reemplazados por nombres genéricos para proteger la privacidad de los menores. Esta página muestra el sistema digital que el Coach Aldo Villavicencio usaba para comunicarse con los papás de sus equipos: avisos, partidos, horarios, reglamentos y uniformes en un solo lugar.</p>
+<div class="main-container">
+    <button class="menu-toggle" onclick="toggleMenu()"><i class="fas fa-bars"></i> Menú</button>
+    <div class="tab-menu">
+        <button class="menu-button active" onclick="openMenu(event, 'general')"><i class="fas fa-info-circle"></i> Información General</button>
+        <button class="menu-button" onclick="openMenu(event, 'micro-varonil')"><i class="fas fa-male"></i> Micro Mixto (3ro)</button>
+        <button class="menu-button" onclick="openMenu(event, 'micro-femenil')"><i class="fas fa-female"></i> Micro Femenil (3 y 4to femenil)</button>
+        <button class="menu-button" onclick="openMenu(event, 'mini-femenil')"><i class="fas fa-female"></i> Mini Femenil (5 y 6to femenil)</button>
+    </div>
+    <div id="general" class="tab-content active">
+        <div class="tab-sub-container">
+            <button class="tab-sub-button active" onclick="openSubTab(event, 'general', 'avisos')">Avisos de la Comunidad</button>
+            <button class="tab-sub-button" onclick="openSubTab(event, 'general', 'reglamento')">Reglamento y Seguro</button>
+            <button class="tab-sub-button" onclick="openSubTab(event, 'general', 'uniformes-tienda')">Uniformes y Tienda</button>
+        </div>
+        <div class="sub-tab-content active" id="avisos"><div class="section-card">
+            <h3><i class="fas fa-bullhorn"></i> Avisos de la Comunidad</h3>
+            <p>Esta sección se actualizará con comunicados importantes, recordatorios de eventos y noticias relevantes para toda la comunidad de baloncesto Salesianos.</p>
+        </div></div>
+        <div class="sub-tab-content" id="reglamento">
+            <div class="section-card"><h3><i class="fas fa-clipboard-list"></i> Reglamento de Conducta</h3><p>Próximo a publicarse.</p></div>
+            <div class="section-card"><h3><i class="fas fa-user-shield"></i> Seguro Médico</h3>
+            <p>Contamos con un <strong>seguro de gastos médicos</strong>. El deducible es de <strong>$800</strong> y la atención es en <strong>Terranova o Saint Joseph</strong>. Para hacer válido el seguro, es necesario llenar una hoja especial que tienen el entrenador o el coordinador de deportes.</p></div>
+        </div>
+        <div class="sub-tab-content" id="uniformes-tienda"><div class="section-card">
+            <h3><i class="fas fa-store"></i> Tienda y Uniformes</h3>
+            <p>El pedido del uniforme se hace en la siguiente liga:</p>
+            <a href="https://store.rovasports.mx/salesianoschapalita" target="_blank" rel="noopener noreferrer" class="cta-button">Ir a la Tienda de Uniformes</a>
+            <p>El jersey debe ordenarse con el nombre preferido del niño y el número asignado (¡sin apodos!).</p>
+            <h4>Para los partidos mientras llegan los uniformes:</h4>
+            <ul><li><strong>Camiseta de deportes</strong> (cara de Don Bosco)</li><li><strong>Short negro</strong></li><li><strong>Calcetas blancas</strong></li></ul>
+        </div></div>
+    </div>
+
+    <div id="micro-varonil" class="tab-content">
+        <div class="tab-sub-container">
+            <button class="tab-sub-button active" onclick="openSubTab(event, 'micro-varonil', 'micro-varonil-proximos')">Próximos Partidos</button>
+            <button class="tab-sub-button" onclick="openSubTab(event, 'micro-varonil', 'micro-varonil-resultados')">Últimos Resultados</button>
+            <button class="tab-sub-button" onclick="openSubTab(event, 'micro-varonil', 'micro-varonil-jugadores')">Jugadors y Horarios</button>
+        </div>
+        <div class="sub-tab-content active" id="micro-varonil-proximos">
+            <div class="section-card">
+                <h3><i class="fas fa-calendar-alt"></i> Próximo Partido: Micro Mixto</h3>
+                <p>¡Atención equipo! Partido contra Kennedy.</p>
+                <ul>
+                    <li><strong>Día:</strong> Viernes 17 de octubre</li>
+                    <li><strong>Rival:</strong> Kennedy</li>
+                    <li><strong>Sede:</strong> Anáhuac Chapalita (Locales)</li>
+                    <li><strong>Hora de Llegada/Calentamiento:</strong> 3:30 p.m.</li>
+                    <li><strong>Hora de Partido:</strong> 4:00 p.m.</li>
+                </ul>
+                <p>👉 <strong>Nota sobre Práctica:</strong> Quien pueda asistir, habrá práctica en el colegio de <strong>2:45 p.m. a 3:30 p.m.</strong></p>
+            </div>
+        </div>
+        <div class="sub-tab-content" id="micro-varonil-resultados">
+            <div class="section-card">
+                <h3><i class="fas fa-trophy"></i> Últimos Resultados</h3>
+                <p>Aquí se publicarán los resultados de los partidos jugados recientemente por el equipo Micro Mixto.</p>
+            </div>
+        </div>
+        <div class="sub-tab-content" id="micro-varonil-jugadores">
+            <div class="section-card">
+                <h3><i class="fas fa-users"></i> Jugadors y Horarios</h3>
+                <h4>Números de Jersey Asignados</h4>
+                <div class="table-container"><table>
+                    <thead><tr><th>Nombre</th><th>Número</th></tr></thead>
+                    <tbody><tr><td>Jugador genérico 1</td><td>23</td></tr>
+<tr><td>Jugador genérico 2</td><td>27</td></tr>
+<tr><td>Jugador genérico 3</td><td>11</td></tr>
+<tr><td>Jugador genérico 4</td><td>17</td></tr>
+<tr><td>Jugador genérico 5</td><td>10</td></tr>
+<tr><td>Jugador genérico 6</td><td>1</td></tr>
+<tr><td>Jugador genérico 7</td><td>99</td></tr>
+<tr><td>Jugador genérico 8</td><td>7</td></tr>
+<tr><td>Jugador genérico 9</td><td>5</td></tr>
+<tr><td>Jugador genérico 10</td><td>8</td></tr>
+<tr><td>Jugador genérico 11</td><td>20</td></tr></tbody>
+                </table></div>
+                <h4>Horarios de Entrenamiento</h4>
+                <p>Lunes a Jueves: <strong>2:15 p.m. a 3:45 p.m.</strong></p>
+                <p>Partidos: <strong>Viernes</strong></p>
+            </div>
+        </div>
+    </div>
+
+    <div id="micro-femenil" class="tab-content">
+        <div class="tab-sub-container">
+            <button class="tab-sub-button active" onclick="openSubTab(event, 'micro-femenil', 'micro-femenil-proximos')">Próximos Partidos</button>
+            <button class="tab-sub-button" onclick="openSubTab(event, 'micro-femenil', 'micro-femenil-resultados')">Últimos Resultados</button>
+            <button class="tab-sub-button" onclick="openSubTab(event, 'micro-femenil', 'micro-femenil-jugadores')">Jugadoras y Horarios</button>
+        </div>
+        <div class="sub-tab-content active" id="micro-femenil-proximos">
+            <div class="section-card">
+                <h3><i class="fas fa-calendar-alt"></i> Próximo Partido: Micro Femenil</h3>
+                <p>¡Atención equipo! Partido contra La Salle.</p>
+                <ul>
+                    <li><strong>Día:</strong> Martes 14 de octubre</li>
+                    <li><strong>Rival:</strong> La Salle</li>
+                    <li><strong>Sede:</strong> Febres La Salle - <a href="https://maps.app.goo.gl/MMDAh5r9Xj4PWQFc7" target="_blank" rel="noopener noreferrer">Ver Ubicación</a></li>
+                    <li><strong>Hora de Llegada/Calentamiento:</strong> 3:45 p.m.</li>
+                    <li><strong>Hora de Partido:</strong> 4:15 p.m.</li>
+                </ul>
+                <p>👉 <strong>Nota sobre Práctica:</strong> Quien pueda asistir, habrá práctica en el colegio de <strong>2:15 p.m. a 3:15 p.m.</strong></p>
+            </div>
+        </div>
+        <div class="sub-tab-content" id="micro-femenil-resultados">
+            <div class="section-card">
+                <h3><i class="fas fa-trophy"></i> Últimos Resultados</h3>
+                <p>Aquí se publicarán los resultados de los partidos jugados recientemente por el equipo Micro Femenil.</p>
+            </div>
+        </div>
+        <div class="sub-tab-content" id="micro-femenil-jugadores">
+            <div class="section-card">
+                <h3><i class="fas fa-users"></i> Jugadoras y Horarios</h3>
+                <h4>Números de Jersey Asignados</h4>
+                <div class="table-container"><table>
+                    <thead><tr><th>Nombre</th><th>Número</th></tr></thead>
+                    <tbody><tr><td>Jugadoraa genérica 1</td><td>8</td></tr>
+<tr><td>Jugadoraa genérica 2</td><td>27</td></tr>
+<tr><td>Jugadoraa genérica 3</td><td>88</td></tr>
+<tr><td>Jugadoraa genérica 4</td><td>26</td></tr>
+<tr><td>Jugadoraa genérica 5</td><td>17</td></tr>
+<tr><td>Jugadoraa genérica 6</td><td>1</td></tr>
+<tr><td>Jugadoraa genérica 7</td><td>10</td></tr>
+<tr><td>Jugadoraa genérica 8</td><td>13</td></tr>
+<tr><td>Jugadoraa genérica 9</td><td>11</td></tr>
+<tr><td>Jugadoraa genérica 10</td><td>99</td></tr></tbody>
+                </table></div>
+                <h4>Horarios de Entrenamiento</h4>
+                <p>Lunes, Miércoles, Jueves y Viernes: <strong>2:15 p.m. a 3:45 p.m.</strong></p>
+                <p>Partidos: <strong>Martes</strong></p>
+            </div>
+        </div>
+    </div>
+
+    <div id="mini-femenil" class="tab-content">
+        <div class="tab-sub-container">
+            <button class="tab-sub-button active" onclick="openSubTab(event, 'mini-femenil', 'mini-femenil-proximos')">Próximos Partidos</button>
+            <button class="tab-sub-button" onclick="openSubTab(event, 'mini-femenil', 'mini-femenil-resultados')">Últimos Resultados</button>
+            <button class="tab-sub-button" onclick="openSubTab(event, 'mini-femenil', 'mini-femenil-jugadores')">Jugadoras y Horarios</button>
+        </div>
+        <div class="sub-tab-content active" id="mini-femenil-proximos">
+            <div class="section-card">
+                <h3><i class="fas fa-calendar-alt"></i> Próximo Partido: Mini Femenil</h3>
+                <p>¡Atención equipo! Partido contra La Salle.</p>
+                <ul>
+                    <li><strong>Día:</strong> Martes 14 de octubre</li>
+                    <li><strong>Rival:</strong> La Salle</li>
+                    <li><strong>Sede:</strong> Febres La Salle - <a href="https://maps.app.goo.gl/MMDAh5r9Xj4PWQFc7" target="_blank" rel="noopener noreferrer">Ver Ubicación</a></li>
+                    <li><strong>Hora de Llegada/Calentamiento:</strong> 4:45 p.m.</li>
+                    <li><strong>Hora de Partido:</strong> 5:15 p.m.</li>
+                </ul>
+                <p>👉 <strong>Nota sobre Práctica:</strong> Quien pueda asistir, habrá práctica en el colegio de <strong>2:15 p.m. a 3:15 p.m.</strong></p>
+            </div>
+        </div>
+        <div class="sub-tab-content" id="mini-femenil-resultados">
+            <div class="section-card">
+                <h3><i class="fas fa-trophy"></i> Últimos Resultados</h3>
+                <p>Aquí se publicarán los resultados de los partidos jugados recientemente por el equipo Mini Femenil.</p>
+            </div>
+        </div>
+        <div class="sub-tab-content" id="mini-femenil-jugadores">
+            <div class="section-card">
+                <h3><i class="fas fa-users"></i> Jugadoras y Horarios</h3>
+                <h4>Números de Jersey Asignados</h4>
+                <div class="table-container"><table>
+                    <thead><tr><th>Nombre</th><th>Número</th></tr></thead>
+                    <tbody><tr><td>Jugadoraa genérica 1</td><td>9</td></tr>
+<tr><td>Jugadoraa genérica 2</td><td>8</td></tr>
+<tr><td>Jugadoraa genérica 3</td><td>6</td></tr>
+<tr><td>Jugadoraa genérica 4</td><td>26</td></tr>
+<tr><td>Jugadoraa genérica 5</td><td>10</td></tr>
+<tr><td>Jugadoraa genérica 6</td><td>15</td></tr>
+<tr><td>Jugadoraa genérica 7</td><td>4</td></tr>
+<tr><td>Jugadoraa genérica 8</td><td>13</td></tr>
+<tr><td>Jugadoraa genérica 9</td><td>7</td></tr>
+<tr><td>Jugadoraa genérica 10</td><td>11</td></tr></tbody>
+                </table></div>
+                <h4>Horarios de Entrenamiento</h4>
+                <p>Lunes, Miércoles, Jueves y Viernes: <strong>2:15 p.m. a 3:45 p.m.</strong></p>
+                <p>Partidos: <strong>Martes</strong></p>
+            </div>
+        </div>
+    </div>
+</div>
+<footer>
+    <p>© 2023 Colegio Salesiano Anáhuac Chapalita · Versión de portafolio del Coach Aldo Villavicencio. Los nombres reales fueron reemplazados por nombres genéricos para proteger la privacidad de los menores.</p>
+</footer>
+<script>
+function openMenu(evt, menuName) {
+    document.querySelectorAll(".tab-content").forEach(el => el.style.display = "none");
+    document.querySelectorAll(".menu-button").forEach(el => el.classList.remove("active"));
+    document.getElementById(menuName).style.display = "block";
+    evt.currentTarget.classList.add("active");
+    if (window.innerWidth <= 992) document.querySelector('.tab-menu').classList.remove('open');
+    var first = document.querySelector('#' + menuName + ' .tab-sub-button');
+    if (first) first.click();
+}
+function openSubTab(evt, parentId, subTabId) {
+    document.getElementById(parentId).querySelectorAll(".sub-tab-content").forEach(el => el.style.display = "none");
+    document.getElementById(parentId).querySelectorAll(".tab-sub-button").forEach(el => el.classList.remove("active"));
+    document.getElementById(subTabId).style.display = "block";
+    evt.currentTarget.classList.add("active");
+}
+function toggleMenu() { document.querySelector('.tab-menu').classList.toggle('open'); }
+document.addEventListener("DOMContentLoaded", function() { document.querySelector(".menu-button").click(); });
+</script>
+</body>
+</html>
