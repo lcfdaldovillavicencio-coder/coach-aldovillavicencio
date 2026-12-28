@@ -5,42 +5,118 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Salesianos Chapalita Basketball — Portafolio Coach Aldo Villavicencio</title>
 <meta name="description" content="Caso de portafolio: sistema digital de comunicación para equipos formativos de básquetbol, avisos, partidos, horarios y uniformes para papás.">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 <style>
-:root{--primary-color:#004d99;--secondary-color:#ffcc00;--tertiary-color:#e6e6e6;--accent-color:#2196F3;--accent-hover:#1976D2;--background-dark:#f0f2f5;--text-dark:#333;--text-light:#fff;--card-bg:#ffffff;--border-color:#e0e0e0}
+:root{
+  --azul:#004d99;--azul-oscuro:#00294f;--azul-medio:#0b6bcb;--celeste:#2196F3;
+  --amarillo:#ffcc00;--amarillo-suave:#fff3c4;
+  --fondo:#eef3f9;--tarjeta:#ffffff;--texto:#1c2b3a;--texto-suave:#5a6b7c;
+  --borde:#dbe6f2;--radio:18px;
+  --sombra:0 10px 30px rgba(0,45,90,.10);--sombra-hover:0 16px 40px rgba(0,45,90,.16);
+}
 *{box-sizing:border-box}
-body{font-family:'Montserrat',sans-serif;background-color:var(--background-dark);margin:0;padding:0;line-height:1.6;color:var(--text-dark);overflow-x:hidden}
-header{background:linear-gradient(135deg,var(--primary-color),#003366);color:var(--text-light);padding:30px 20px;text-align:center;border-bottom:8px solid var(--secondary-color);box-shadow:0 4px 15px rgba(0,0,0,.1)}
-.header-content{display:flex;justify-content:center;align-items:center;gap:20px;flex-wrap:wrap}
-.logo{width:90px;height:auto;border-radius:50%;border:3px solid var(--secondary-color);box-shadow:0 0 10px rgba(255,255,255,.2);transition:transform .3s ease}
-.logo:hover{transform:scale(1.1)}
-.titles h1{margin:0;font-size:2.5em;font-weight:700}
-.titles h2{margin:5px 0 0;font-size:1.2em;font-weight:400;color:var(--secondary-color)}
-.disclaimer{max-width:1200px;margin:20px auto 0;padding:14px 20px;background:#fff8e1;border-left:5px solid var(--secondary-color);border-radius:8px;font-size:.95em}
-.main-container{max-width:1200px;margin:30px auto;padding:20px;background-color:var(--card-bg);box-shadow:0 10px 30px rgba(0,0,0,.1);border-radius:12px}
-.menu-toggle{display:none;width:100%;padding:15px;background-color:var(--primary-color);color:var(--text-light);border:none;border-radius:8px;font-size:1.1em;font-weight:600;cursor:pointer;margin-bottom:15px}
-.tab-menu{display:flex;flex-wrap:nowrap;justify-content:center;gap:10px;margin-bottom:25px;border-bottom:2px solid var(--border-color);padding-bottom:15px}
-.menu-button{background-color:var(--tertiary-color);border:none;border-radius:50px;padding:15px 30px;font-size:1.1em;font-weight:600;color:var(--primary-color);cursor:pointer;transition:all .3s ease;flex:1 1 auto;white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:10px;box-shadow:0 4px 6px rgba(0,0,0,.1)}
-.menu-button:hover,.menu-button.active{background-color:var(--accent-color);color:var(--text-light)}
-.tab-content,.sub-tab-content{display:none;animation:fadeIn .8s ease-in-out}
-.tab-content.active,.sub-tab-content.active{display:block}
-@keyframes fadeIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
-.tab-sub-container{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:20px 0;border-bottom:1px solid var(--border-color);padding-bottom:10px}
-.tab-sub-button{background:transparent;border:none;padding:10px 15px;font-size:1em;font-weight:600;color:var(--text-dark);cursor:pointer;border-bottom:2px solid transparent}
-.tab-sub-button:hover,.tab-sub-button.active{color:var(--primary-color);border-bottom:2px solid var(--primary-color)}
-.section-card{background:var(--card-bg);border-left:5px solid var(--secondary-color);padding:25px;margin-bottom:25px;border-radius:8px;box-shadow:0 4px 15px rgba(0,0,0,.05)}
-h3,h4{color:var(--primary-color);font-weight:700;margin-top:0}
-ul{list-style:none;padding-left:0} li{margin-bottom:12px;position:relative;padding-left:25px} li::before{content:"🏀";position:absolute;left:0}
-.table-container{overflow-x:auto}
-table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.95em}
-th,td{padding:12px 15px;text-align:left;border-bottom:1px solid var(--border-color)}
-th{background:var(--primary-color);color:var(--text-light)} tr:nth-child(even){background:#f9f9f9}
-.cta-button{display:inline-block;padding:14px 28px;background:var(--accent-color);color:var(--text-light);text-decoration:none;border-radius:50px;margin-top:15px;font-weight:600}
-.cta-button:hover{background:var(--accent-hover)}
-footer{text-align:center;padding:20px;background:var(--primary-color);color:var(--text-light);margin-top:30px;border-top:5px solid var(--secondary-color);font-size:.9em}
-@media (max-width:992px){.menu-toggle{display:flex;align-items:center;justify-content:center;gap:10px}.tab-menu{flex-direction:column;display:none;border-bottom:none}.tab-menu.open{display:flex}.menu-button{width:100%}.tab-sub-container{flex-direction:column}.tab-sub-button,.cta-button{width:100%}}
-@media (max-width:768px){.header-content{flex-direction:column}.titles h1{font-size:2em}}
+html{scroll-behavior:smooth}
+body{font-family:'Montserrat',system-ui,sans-serif;background:
+  radial-gradient(900px 420px at 85% -120px,rgba(255,204,0,.20),transparent 60%),
+  radial-gradient(1000px 520px at -10% 0,rgba(33,150,243,.16),transparent 55%),
+  var(--fondo);
+  margin:0;padding:0;line-height:1.65;color:var(--texto);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+/* ===== HERO ===== */
+header{position:relative;color:#fff;text-align:center;padding:64px 20px 76px;overflow:hidden;
+  background:linear-gradient(135deg,#001f3d 0%,var(--azul) 55%,var(--azul-medio) 100%)}
+header::before{content:"";position:absolute;inset:0;opacity:.16;
+  background:repeating-linear-gradient(115deg,transparent 0 46px,rgba(255,255,255,.55) 46px 47px)}
+header::after{content:"";position:absolute;left:50%;bottom:-46px;width:520px;height:92px;transform:translateX(-50%);
+  background:radial-gradient(closest-side,rgba(255,204,0,.55),transparent);filter:blur(6px)}
+.header-content{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:18px;animation:heroIn .7s ease both}
+@keyframes heroIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.logo{width:104px;height:104px;object-fit:cover;border-radius:50%;border:4px solid var(--amarillo);
+  box-shadow:0 12px 32px rgba(0,0,0,.35);transition:transform .35s ease;background:#fff}
+.logo:hover{transform:scale(1.06) rotate(-2deg)}
+.eyebrow{display:inline-block;padding:6px 16px;border:1px solid rgba(255,204,0,.65);border-radius:999px;
+  color:var(--amarillo);font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;background:rgba(0,0,0,.18)}
+.titles h1{margin:0;font-size:clamp(2rem,5.4vw,3.4rem);font-weight:900;letter-spacing:-.02em;line-height:1.08;text-wrap:balance}
+.titles h1 .accent{color:var(--amarillo)}
+.titles h2{margin:10px 0 0;font-size:clamp(1rem,2.4vw,1.25rem);font-weight:500;color:#cfe5ff}
+.hero-strip{height:6px;background:linear-gradient(90deg,var(--amarillo),#ffe27a,var(--amarillo))}
+/* ===== DISCLAIMER ===== */
+.disclaimer{max-width:1120px;margin:26px auto 0;padding:16px 22px;background:linear-gradient(180deg,#fffbe9,#fff6d6);
+  border:1px solid #f2dd8a;border-left:6px solid var(--amarillo);border-radius:14px;font-size:.95rem;color:#5c4d00;box-shadow:var(--sombra)}
+/* ===== CONTENEDOR ===== */
+.main-container{max-width:1120px;margin:26px auto 40px;padding:26px;background:rgba(255,255,255,.72);
+  backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.8);box-shadow:var(--sombra);border-radius:24px}
+.menu-toggle{display:none;width:100%;padding:15px;background:linear-gradient(135deg,var(--azul),var(--azul-medio));color:#fff;
+  border:none;border-radius:14px;font:600 1.05rem 'Montserrat',sans-serif;cursor:pointer;margin-bottom:16px;box-shadow:var(--sombra)}
+/* ===== PESTAÑAS PILL ===== */
+.tab-menu{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:8px}
+.menu-button{background:#fff;border:2px solid var(--borde);border-radius:999px;padding:13px 24px;
+  font:700 .98rem 'Montserrat',sans-serif;color:var(--azul);cursor:pointer;flex:1 1 auto;white-space:nowrap;
+  display:flex;align-items:center;justify-content:center;gap:9px;transition:all .25s ease}
+.menu-button i{color:var(--celeste);transition:color .25s ease}
+.menu-button:hover{transform:translateY(-3px);border-color:var(--celeste);box-shadow:var(--sombra-hover)}
+.menu-button.active{background:linear-gradient(135deg,var(--azul),var(--azul-medio));color:#fff;border-color:transparent;box-shadow:0 12px 26px rgba(0,77,153,.35)}
+.menu-button.active i{color:var(--amarillo)}
+.tab-content,.sub-tab-content{display:none}
+.tab-content.active,.sub-tab-content.active{display:block;animation:fadeUp .45s ease both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.tab-sub-container{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:22px 0 20px}
+.tab-sub-button{background:#eaf2fb;border:1px solid transparent;border-radius:999px;padding:10px 20px;
+  font:600 .95rem 'Montserrat',sans-serif;color:var(--texto-suave);cursor:pointer;transition:all .25s ease}
+.tab-sub-button:hover{color:var(--azul);transform:translateY(-2px)}
+.tab-sub-button.active{background:var(--amarillo);color:#3d3200;box-shadow:0 8px 20px rgba(255,204,0,.45)}
+/* ===== TARJETAS ===== */
+.section-card{background:var(--tarjeta);border:1px solid var(--borde);border-top:5px solid var(--amarillo);
+  padding:28px;margin-bottom:22px;border-radius:var(--radio);box-shadow:var(--sombra);transition:transform .3s ease,box-shadow .3s ease}
+.section-card:hover{transform:translateY(-4px);box-shadow:var(--sombra-hover)}
+h3{color:var(--azul-oscuro);font-size:1.35rem;font-weight:800;margin:0 0 12px;display:flex;align-items:center;gap:12px}
+h3 i{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;border-radius:12px;
+  background:linear-gradient(135deg,var(--azul),var(--celeste));color:var(--amarillo);font-size:1.05rem;box-shadow:0 8px 18px rgba(0,77,153,.3)}
+h4{color:var(--azul);font-size:1.05rem;font-weight:700;margin:22px 0 8px}
+p{margin:0 0 12px}
+a{color:var(--azul-medio);font-weight:600}
+ul{list-style:none;padding:0;margin:0}
+li{margin-bottom:10px;position:relative;padding:10px 14px 10px 44px;background:#f4f8fd;border:1px solid var(--borde);border-radius:12px}
+li::before{content:"🏀";position:absolute;left:13px;top:9px}
+li strong{color:var(--azul-oscuro)}
+/* ===== TABLAS ===== */
+.table-container{overflow-x:auto;border-radius:14px;border:1px solid var(--borde);margin:14px 0 6px}
+table{width:100%;border-collapse:collapse;font-size:.95rem;background:#fff}
+th{background:linear-gradient(135deg,var(--azul),var(--azul-medio));color:#fff;text-align:left;
+  padding:14px 18px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;font-size:.8rem}
+td{padding:12px 18px;border-bottom:1px solid #edf3fa}
+tbody tr{transition:background .2s ease}
+tbody tr:nth-child(even){background:#f7fbff}
+tbody tr:hover{background:var(--amarillo-suave)}
+td:last-child{font-weight:800;color:var(--azul)}
+/* ===== BOTONES ===== */
+.cta-button{display:inline-flex;align-items:center;gap:10px;padding:15px 30px;margin:8px 0 14px;
+  background:linear-gradient(135deg,var(--amarillo),#ffb300);color:#3d3200;text-decoration:none;border-radius:999px;
+  font-weight:800;box-shadow:0 12px 26px rgba(255,179,0,.4);transition:all .25s ease}
+.cta-button:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 18px 34px rgba(255,179,0,.5)}
+/* ===== FOOTER ===== */
+footer{text-align:center;padding:34px 20px;color:#cfe5ff;font-size:.92rem;
+  background:linear-gradient(135deg,#001f3d,var(--azul));border-top:6px solid var(--amarillo)}
+footer p{max-width:900px;margin:0 auto}
+/* ===== MÓVIL ===== */
+@media (max-width:992px){
+  .menu-toggle{display:flex;align-items:center;justify-content:center;gap:10px}
+  .tab-menu{flex-direction:column;display:none}
+  .tab-menu.open{display:flex;animation:fadeUp .35s ease both}
+  .menu-button{width:100%;white-space:normal}
+  .tab-sub-container{flex-direction:column}
+  .tab-sub-button,.cta-button{width:100%;justify-content:center;text-align:center}
+}
+@media (max-width:640px){
+  header{padding:46px 16px 58px}
+  .logo{width:88px;height:88px}
+  .disclaimer{margin:18px 14px 0}
+  .main-container{margin:18px 12px 30px;padding:18px 14px;border-radius:20px}
+  .section-card{padding:22px 18px}
+  h3{font-size:1.18rem}
+  li{padding-left:40px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
@@ -48,11 +124,13 @@ footer{text-align:center;padding:20px;background:var(--primary-color);color:var(
     <div class="header-content">
         <img src="https://i.imgur.com/LxkAOdu.png" alt="Logo Salesiano Anáhuac Chapalita" class="logo">
         <div class="titles">
-            <h1>Salesianos Chapalita Basketball</h1>
+            <span class="eyebrow">Portafolio · Coach Aldo Villavicencio</span>
+            <h1>Salesianos Chapalita <span class="accent">Basketball</span></h1>
             <h2>Colegio Salesiano Anáhuac Chapalita</h2>
         </div>
     </div>
 </header>
+<div class="hero-strip"></div>
 <p class="disclaimer"><strong>Versión de portafolio:</strong> los nombres reales fueron reemplazados por nombres genéricos para proteger la privacidad de los menores. Esta página muestra el sistema digital que el Coach Aldo Villavicencio usaba para comunicarse con los papás de sus equipos: avisos, partidos, horarios, reglamentos y uniformes en un solo lugar.</p>
 <div class="main-container">
     <button class="menu-toggle" onclick="toggleMenu()"><i class="fas fa-bars"></i> Menú</button>
