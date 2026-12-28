@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Liberty Pub — Sitio de prueba | Centro GDL</title>
+<meta name="description" content="Sitio de prueba y propuesta digital para Liberty Pub, Centro de Guadalajara. No es el sitio oficial.">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+:root{--bg:#0d0f14;--card:#171a22;--gold:#f5b942;--red:#e63946;--text:#f4f1ea;--muted:#b8b3a7}
+*{box-sizing:border-box}body{margin:0;font-family:Montserrat,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+.disclaimer{background:var(--gold);color:#111;text-align:center;padding:12px 18px;font-weight:800}
+.hero{padding:90px 20px 70px;text-align:center;background:radial-gradient(circle at 20% 0,rgba(245,185,66,.35),transparent 45%),radial-gradient(circle at 85% 10%,rgba(230,57,70,.35),transparent 45%),linear-gradient(160deg,#141824,#0d0f14)}
+.pill{display:inline-block;border:1px solid var(--gold);color:var(--gold);border-radius:999px;padding:6px 16px;font-weight:700;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase}
+h1{font-size:clamp(2.6rem,8vw,5rem);margin:18px 0 6px;font-weight:900}h1 span{color:var(--gold)}
+.hero p{color:var(--muted);max-width:640px;margin:0 auto 28px}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--gold),#ff8c42);color:#111;font-weight:800;padding:14px 30px;border-radius:999px;text-decoration:none;margin:4px}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid #444}
+section{max-width:1100px;margin:0 auto;padding:56px 20px}
+h2{font-size:clamp(1.7rem,4vw,2.4rem);margin:0 0 8px}h2 span{color:var(--gold)}
+.sub{color:var(--muted);margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin-top:26px}
+.card{background:var(--card);border:1px solid #262b38;border-top:4px solid var(--gold);border-radius:18px;padding:26px}
+.card i{font-size:1.8rem;color:var(--gold)}
+.tag{color:var(--red);font-weight:800;font-size:.78rem;text-transform:uppercase;letter-spacing:.06em}
+.script{background:#10131b;border-left:5px solid var(--red);border-radius:12px;padding:22px 26px;margin:18px 0}
+.script b{color:var(--gold)}
+.chat{background:#10131b;border-radius:14px;padding:20px;margin:14px 0}
+.chat .q{color:var(--muted)}.chat .a{background:#1d2230;border-radius:12px;padding:12px 16px;margin-top:8px}
+footer{text-align:center;color:var(--muted);padding:36px 20px;border-top:1px solid #262b38}
+</style>
+</head>
+<body>
+<div class="disclaimer">⚠️ Sitio de prueba / propuesta digital. No es el sitio oficial de Liberty Pub. Textos, promos y horarios son ejemplos editables.</div>
+
+<header class="hero">
+  <span class="pill">Centro · Guadalajara</span>
+  <h1>LIBERTY <span>PUB</span></h1>
+  <p>Tu punto de encuentro en el Centro: buena música, ambiente relajado y la mejor compañía. <em>(Texto de propuesta, editable por el negocio.)</em></p>
+  <a class="btn" href="#promos">Ver promos de la semana</a>
+  <a class="btn ghost" href="#brief">Ver la propuesta digital</a>
+</header>
+
+<section id="promos">
+  <h2>Promos <span>de ejemplo</span></h2>
+  <p class="sub">Propuestas para validar con el dueño. Sin precios reales hasta que el negocio los confirme.</p>
+  <div class="grid">
+    <div class="card"><span class="tag">Propuesta</span><h3><i class="fas fa-beer-mug-empty"></i> Tarde de amigos</h3><p>Promo de tarde entre semana para grupos que llegan temprano. <em>Precio y horario por definir.</em></p></div>
+    <div class="card"><span class="tag">Propuesta</span><h3><i class="fas fa-music"></i> Noche de DJ / música en vivo</h3><p>Una noche temática por semana anunciada en video corto 48 horas antes. <em>Día por definir.</em></p></div>
+    <div class="card"><span class="tag">Propuesta</span><h3><i class="fas fa-users"></i> Cumpleaños en el pub</h3><p>Mesa reservada para grupos con aviso por WhatsApp. <em>Condiciones por definir.</em></p></div>
+  </div>
+</section>
+
+<section>
+  <h2>El <span>ambiente</span></h2>
+  <p class="sub">Texto de propuesta: un pub de barrio en el Centro de Guadalajara, frente a la zona de foros y bares de Mariano Bárcenas. Música, conversación y trato de cuates. Ubicación exacta y horarios oficiales: por confirmar con el negocio.</p>
+  <div class="grid">
+    <div class="card"><i class="fas fa-record-vinyl"></i><h3>Música</h3><p>Del rock al house, según la noche. <em>Programación de ejemplo.</em></p></div>
+    <div class="card"><i class="fas fa-couch"></i><h3>Ambiente</h3><p>Relajado, sin poses: llegar, pedir algo y quedarte a platicar.</p></div>
+    <div class="card"><i class="fas fa-location-dot"></i><h3>Zona</h3><p>Centro de Guadalajara, zona Mariano Bárcenas. <em>Dirección exacta por confirmar.</em></p></div>
+  </div>
+</section>
+
+<section id="brief">
+  <h2>Brief 001 aplicado: <span>videos + respuestas asistidas</span></h2>
+  <p class="sub">Piloto de contenido para el bar sin que el dueño salga en cámara. Todo es borrador: nada se publica ni se envía sin aprobación humana.</p>
+
+  <h3>🎬 Guion de video de 45 segundos</h3>
+  <div class="script">
+    <p><b>0-3 s · Hook:</b> "¿Buscas dónde caer en el Centro sin gastar una fortuna?" <em>(texto grande en pantalla, toma de la barra)</em></p>
+    <p><b>3-15 s · Problema:</b> "Entre semana todo cierra temprano o sale carísimo, y acabas en el mismo lugar de siempre."</p>
+    <p><b>15-32 s · Ejemplo:</b> "En Liberty Pub, en el Centro, hay música, ambiente de cuates y promos entre semana." <em>(tomas de ambiente, vasos, DJ; nadie habla a cámara)</em></p>
+    <p><b>32-45 s · Beneficio + acción:</b> "Arma el plan hoy: etiqueta a tu grupo y mándanos mensaje para reservar mesa. Te esperamos en el Centro."</p>
+    <p><em>Subtítulos siempre: se entiende sin audio. Una sola idea, una sola acción.</em></p>
+  </div>
+
+  <h3>📱 3 ideas de videos cortos</h3>
+  <div class="grid">
+    <div class="card"><span class="tag">Video 1</span><h3>"El plan de jueves en el Centro"</h3><p>Recorrido rápido: calle, puerta, barra, música. Hook: "Esto es jueves en el Centro y nadie te lo había enseñado".</p></div>
+    <div class="card"><span class="tag">Video 2</span><h3>"3 razones para caer entre semana"</h3><p>Lista en pantalla con tomas de ambiente. Cierre: "La cuarta la descubres aquí".</p></div>
+    <div class="card"><span class="tag">Video 3</span><h3>"Así se arma un cumpleaños aquí"</h3><p>Mesa lista, grupo llegando, brindis. Cierre con acción: "Reserva la tuya por mensaje".</p></div>
+  </div>
+
+  <h3>💬 Borradores de respuesta asistida</h3>
+  <p class="sub">Respuestas tipo que el dueño revisa y aprueba antes de enviar. Nunca se mandan en automático.</p>
+  <div class="chat"><p class="q">Cliente: "¿A qué hora abren hoy?"</p><div class="a">¡Qué onda! Hoy abrimos a las <b>[hora por confirmar]</b>. ¿Te aparto mesa? 🍻</div></div>
+  <div class="chat"><p class="q">Cliente: "Quiero reservar para 6 el viernes"</p><div class="a">¡Claro! Te aparto mesa para 6 el viernes. ¿A qué hora llegan y a nombre de quién queda?</div></div>
+  <div class="chat"><p class="q">Cliente: "¿Dónde están?"</p><div class="a">Estamos en el Centro de Guadalajara, zona Mariano Bárcenas <b>[ubicación exacta por confirmar]</b>. Te mando la ubicación por aquí 📍</div></div>
+</section>
+
+<footer>
+  <p>Sitio de prueba / propuesta, no es el sitio oficial de Liberty Pub.</p>
+  <p>Experimento digital de Coach Aldo Villavicencio · Guadalajara</p>
+</footer>
+</body>
+</html>
